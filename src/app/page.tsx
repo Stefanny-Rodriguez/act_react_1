@@ -1,6 +1,6 @@
 'use client';
 
-import Usuario from 'components/Usuario';
+import Usuario from './components/Usuario';
 
 export default function Home() {
   const usuarios = [
